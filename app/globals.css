@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Raleway:wght@300;400;500;600&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --gold: #C9A84C;
+  --gold-light: #E8C97A;
+  --dark: #0D0D0D;
+  --dark2: #1A1A1A;
+  --dark3: #2A2A2A;
+  --cream: #F5F0E8;
+  --cream2: #EDE8DC;
+  --text-muted: #888;
+  --red-got: #8B1A1A;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Raleway', sans-serif;
+  background: var(--cream);
+  color: var(--dark);
+}
+
+.font-display { font-family: 'Cinzel', serif; }
+
+.btn-primary {
+  background: var(--dark);
+  color: var(--gold);
+  border: 1px solid var(--gold);
+  padding: 12px 32px;
+  font-family: 'Cinzel', serif;
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s;
+  text-decoration: none;
+  display: inline-block;
+}
+.btn-primary:hover { background: var(--gold); color: var(--dark); }
+
+.btn-outline {
+  background: transparent;
+  color: var(--dark);
+  border: 1px solid var(--dark);
+  padding: 11px 28px;
+  font-family: 'Cinzel', serif;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s;
+  text-decoration: none;
+  display: inline-block;
+}
+.btn-outline:hover { background: var(--dark); color: var(--gold); }
+
+input, select, textarea {
+  font-family: 'Raleway', sans-serif;
+  border: 1px solid #ccc;
+  padding: 10px 14px;
+  width: 100%;
+  font-size: 14px;
+  background: #fff;
+  outline: none;
+  transition: border 0.2s;
+}
+input:focus, select:focus, textarea:focus { border-color: var(--gold); }
+
+/* ── RESPONSIVE ── */
+
+/* Navbar mobile */
+@media (max-width: 640px) {
+  nav > div {
+    padding: 0 1rem !important;
+    height: 56px !important;
+  }
+  nav a[href="/"], nav a[href="/about"] {
+    display: none;
+  }
+}
+
+/* Hero mobile */
+@media (max-width: 640px) {
+  section[style*="85vh"], section[style*="92vh"] {
+    padding: 1.5rem 1rem !important;
+  }
+  .btn-primary, .btn-outline {
+    padding: 10px 20px;
+    font-size: 11px;
+  }
+}
+
+/* Product grid — auto responsive already via auto-fill */
+
+/* Product detail mobile */
+@media (max-width: 768px) {
+  /* checkout grid */
+  main > div[style*="gridTemplateColumns"] {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* Cart mobile */
+@media (max-width: 640px) {
+  /* cart summary becomes full width */
+  div[style*="340px"] {
+    width: 100% !important;
+  }
+}
+
+/* Admin mobile */
+@media (max-width: 640px) {
+  div[style*="GOT ADMIN"] {
+    gap: 16px !important;
+    padding: 0 1rem !important;
+    font-size: 11px !important;
+  }
+}
