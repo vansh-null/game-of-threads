@@ -88,7 +88,7 @@ export default function CheckoutPage() {
         {/* Summary */}
         <div style={{ border: '1px solid #e5e5e5', padding: '2rem', alignSelf: 'start' }}>
           <p style={{ fontFamily: 'Cinzel, serif', fontSize: 16, marginBottom: 24 }}>Order Summary</p>
-          {items.map((item, i) => (
+          {items.map((item: any, i: number) => (
             <div key={i} style={{ display: 'flex', justifyContent: 'space-between', marginBottom: 12, fontSize: 14 }}>
               <span style={{ color: '#555' }}>{item.name} × {item.qty} <span style={{ fontSize: 12, color: 'var(--text-muted)' }}>({item.size})</span></span>
               <span style={{ fontWeight: 600 }}>₹{item.price * item.qty}</span>
