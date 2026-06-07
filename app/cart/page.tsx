@@ -22,7 +22,7 @@ export default function CartPage() {
         
         {/* Items */}
         <div>
-          {items.map((item, i) => (
+          {items.map((item: any, i: number) => (
             <div key={i} style={{ display: 'flex', gap: 20, padding: '24px 0', borderBottom: '1px solid #eee' }}>
               <div style={{ position: 'relative', width: 100, height: 130, flexShrink: 0, background: 'var(--cream2)' }}>
                 {item.images?.[0] && <Image src={item.images[0]} alt={item.name} fill style={{ objectFit: 'cover' }} />}
